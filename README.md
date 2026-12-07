@@ -4,12 +4,12 @@
 
 Predicting passenger survival aboard the Titanic using Machine Learning and Python.
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-blue?logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Scikit--Learn-ML-orange?logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-ML-orange?logo=scikitlearn\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Kaggle-Competition-20BEFF?logo=kaggle&logoColor=white](https://img.shields.io/badge/Kaggle-Competition-20BEFF?logo=kaggle\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-success](https://img.shields.io/badge/Status-Completed-success)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-ML-orange?logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kaggle-Competition-20BEFF?logo=kaggle&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Completed-success" />
+</p>
 
 ---
 
@@ -134,4 +134,4 @@ Through this project, I gained practical experience in:
 
 ---
 
-\<p align="center">   \<b>My first step into the world of Machine Learning 🚀\</b>   \<br/>   Learning by building, experimenting, and improving. \</p>
+<p align="center">   <b>My first step into the world of Machine Learning 🚀</b>   <br/>   Learning by building, experimenting, and improving. </p>
